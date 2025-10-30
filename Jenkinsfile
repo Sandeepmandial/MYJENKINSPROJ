@@ -9,10 +9,9 @@ pipeline {
             }
         }
 
-        stage('Install Dependencies') {
-            steps {
-                echo 'Installing npm packages...'
-                sh 'npm install'
+    stage('Install Dependencies') {
+        steps {
+            bat 'npm install'  // Changed from sh to bat
             }
         }
 
