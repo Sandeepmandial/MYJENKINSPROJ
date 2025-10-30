@@ -15,12 +15,12 @@ pipeline {
             }
         }
 
-        stage('Build') {
-            steps {
-                echo 'Building the React app...'
-                sh 'npm run build'
-            }
-        }
+stage('Build') {
+    steps {
+        echo 'Building the React app...'
+        bat 'npm run build' // <--- Changed from 'sh' to 'bat'
+    }
+}
 
         stage('Docker Build') {
             steps {
